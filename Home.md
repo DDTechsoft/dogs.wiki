@@ -1,4 +1,3 @@
 ## Welcome to the dogs wiki!
 
-**Home**
-* [Dogs wiki homepage](https://github.com/Davekeyz/dogs/wiki/)
+This is a website built by burky for Git tutorial. Dogs website? Hmmm... maybe he likes dogs
